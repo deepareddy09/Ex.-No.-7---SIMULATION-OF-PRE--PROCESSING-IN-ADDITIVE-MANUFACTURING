@@ -45,8 +45,15 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="811" height="422" alt="Screenshot 2026-12-08 105343" src="https://github.com/user-attachments/assets/bf4a67cd-2df1-4e3f-bcf4-56077297bb2f" />
+
+<img width="806" height="417" alt="Screenshot 2026-12-08 105351" src="https://github.com/user-attachments/assets/f12a8d79-fa3a-4fb2-9a51-abf6be5f3401" />
+
+<img width="811" height="425" alt="Screenshot 2026-12-08 105401" src="https://github.com/user-attachments/assets/e3ac0f3e-cb52-4ae5-adcd-de91e50ad787" />
+
+
+### Name: DEEPA REDDY D
+### Register Number: 26009621
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
